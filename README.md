@@ -1,92 +1,96 @@
-Image Processing Studio (Tkinter + OpenCV)
+Here’s your cleaned and properly formatted **README.md** file ready for GitHub:
 
-A powerful desktop-based Image Processing GUI application built with Python, Tkinter, and OpenCV. This tool allows users to load images, apply real-time enhancements, perform batch processing, and export results with ease.
+````markdown
+# 🖼️ Image Processing Studio
 
-✨ Features
-🧰 Core Functionality
-Load and preview images
-Apply real-time image processing
-Side-by-side comparison (Original vs Processed)
-Zoom controls for better inspection
-Reset image or full settings
-🎛️ Image Processing Options
-Grayscale conversion
-Auto deskew (document correction)
-Smoothing filters:
-Gaussian Blur
-Median Blur
-Bilateral Filter
-Edge detection (Canny)
-Contrast & Brightness adjustment
-CLAHE (Adaptive Histogram Equalization)
-📊 Visualization
-RGB Color Histogram (live update)
-PSNR (Peak Signal-to-Noise Ratio) calculation
-⚡ Batch Processing
-Process entire folders of images
-Automatic saving of:
-Processed images
-Side-by-side comparisons
-Optional PDF reports
-📄 Export Options
-Save processed image (JPG/PNG)
-Export side-by-side comparison
-Generate PDF reports (requires reportlab)
-🖥️ UI Highlights
-Scrollable modern GUI
-Real-time updates with debouncing
-Clean layout with preview panels
-Interactive controls and sliders
-📦 Requirements
+A desktop application for real-time image processing built with **Python, Tkinter, and OpenCV**. Load images, apply enhancements, compare results side-by-side, and export in multiple formats.
 
-Install dependencies using pip:
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![OpenCV](https://img.shields.io/badge/OpenCV-Enabled-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-pip install opencv-python pillow numpy reportlab
-🔧 Built-in Libraries Used
-tkinter (GUI)
-threading
-os
-🚀 How to Run
+---
+
+## ✨ Features
+
+### 🔧 Processing Tools
+- Grayscale conversion and auto-deskew for documents  
+- Smoothing filters:
+  - Gaussian
+  - Median
+  - Bilateral  
+- Canny edge detection  
+- Contrast, brightness, and CLAHE adjustments  
+
+### 📊 Visualization & Analysis
+- Side-by-side original vs. processed comparison  
+- Live RGB histogram  
+- PSNR (Peak Signal-to-Noise Ratio) metrics  
+- Zoom controls for detailed inspection  
+
+### ⚡ Batch & Export
+- Process entire folders with background threading  
+- Save as JPG/PNG with quality control  
+- Export comparison images  
+- Generate PDF reports *(requires reportlab)*  
+
+---
+
+## 🚀 Quick Start
+
+### 📦 Installation
+
+```bash
+pip install opencv-python pillow numpy
+pip install reportlab  # optional, for PDF export
+````
+
+### ▶️ Run
+
+```bash
 python main.py
+```
 
-Replace main.py with your script filename if different.
+---
 
-📂 Project Structure
+## 🎯 Presets
+
+| Preset           | What it does               |
+| ---------------- | -------------------------- |
+| Document Enhance | Deskew → Grayscale → CLAHE |
+| Photo Enhance    | Smoothing → Contrast boost |
+| Edges            | Canny edge detection       |
+
+---
+
+## 📁 Project Structure
+
+```
 .
-├── main.py          # Main application script
-├── README.md        # Project documentation
-└── sample_image.png # Optional sample image
-🎯 Presets
+├── main.py           # Application entry point
+├── README.md
+└── sample_image.png  # Optional test image
+```
 
-Quick presets for common tasks:
+---
 
-Preset	Description
-Document Enhance	Deskew + grayscale + CLAHE
-Photo Enhance	Smooth + contrast boost
-Edges	Edge detection mode
-🧠 Key Concepts Used
-OpenCV image transformations
-Histogram visualization
-Adaptive thresholding & CLAHE
-Image compression (JPEG quality control)
-Multithreading for smooth UI
-📌 Optional Feature
-PDF Report Export
+## ⚠️ Notes
 
-Includes:
+* Large images may process slowly; UI remains responsive using threading
+* PDF export requires `reportlab` — feature disables automatically if not installed
 
-Side-by-side image
-PSNR value
-Processing parameters
+---
 
-Enable by installing:
+## ❤️ Author
 
-pip install reportlab
-⚠️ Notes
-Large images may take longer to process
-Batch processing runs in background threads
-PDF export is disabled if reportlab is not installed
+Built with love by **Utkarsh Chauhan**
 
-👨‍💻 Author
+```
 
-Developed with love by Utkarsh Chauhan using Python, OpenCV, and Tkinter.
+---
+
+If you want to level this up further, I can:
+- Add a **GIF demo section** (huge impact 🔥)
+- Include **download/release buttons**
+- Make it **resume/portfolio optimized** 🚀
+```
