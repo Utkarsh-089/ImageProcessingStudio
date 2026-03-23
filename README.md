@@ -1,6 +1,3 @@
-Here’s your cleaned and properly formatted **README.md** file ready for GitHub:
-
-````markdown
 # 🖼️ Image Processing Studio
 
 A desktop application for real-time image processing built with **Python, Tkinter, and OpenCV**. Load images, apply enhancements, compare results side-by-side, and export in multiple formats.
@@ -93,4 +90,3 @@ If you want to level this up further, I can:
 - Add a **GIF demo section** (huge impact 🔥)
 - Include **download/release buttons**
 - Make it **resume/portfolio optimized** 🚀
-```
